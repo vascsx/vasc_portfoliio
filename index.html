@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Anderson Vasconcelos - QA Engineer with 2+ years of experience in manual testing and backend/frontend automation">
+    <meta name="keywords" content="QA Engineer, Quality Assurance, Test Automation, Playwright, React, AWS">
+    <meta name="author" content="Anderson Vasconcelos">
+    <meta name="theme-color" content="#3b82f6">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Anderson Vasconcelos - QA Engineer">
+    <meta property="og:description" content="QA Engineer with 2+ years of experience in manual testing and backend/frontend automation in financial systems">
+    <meta property="og:image" content="./img/AndersonQA.svg">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Anderson Vasconcelos - QA Engineer">
+    <meta property="twitter:description" content="QA Engineer with 2+ years of experience in manual testing and backend/frontend automation in financial systems">
+    <meta property="twitter:image" content="./img/AndersonQA.svg">
+    
+    <title>Anderson Vasconcelos - QA Engineer</title>
+    
+    <!-- Preload critical resources -->
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="./assets/img/logo.svg" alt="logo of Anderson Vasconcelos">
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#career">Career</a></li>
+            </ul>
+            <div class="nav-right">
+            <div class="lang-switch" title="Change language">
+                <span class="lang-label" id="langLabel">EN</span>
+                <label class="switch">
+                    <input type="checkbox" id="langToggle">
+                    <span class="slider"></span>
+                </label>
+                <span class="lang-label" id="langLabelPt">PT</span>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Loading Animation -->
+    <div class="loader-wrapper" id="loader">
+        <div class="loader">
+            <div class="loader-circle"></div>
+        </div>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTop" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Anderson<br>Vasconcelos</h1>
+                    <p class="subtitle">QA Engineer</p>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/andersonvasconcelos17" target="_blank" rel="noopener noreferrer" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com/vascsx" target="_blank" rel="noopener noreferrer" class="social-icon"><i class="fab fa-github"></i></a>
+                        <a href="https://www.instagram.com/vasc.qa" target="_blank" rel="noopener noreferrer" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    </div>
+                    <div class="cta-buttons">
+                        <a href="./anderson_vasconcelos_qa.pdf" download="Anderson_Vasconcelos_CV.pdf" class="btn-primary">Download CV <i class="fas fa-download"></i></a>
+                        <a href="https://linkedin.com/in/andersonvasconcelos17" target="_blank" rel="noopener noreferrer" class="btn-secondary"><i class="fas fa-comment"></i> Let's talk</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="profile-illustration">
+                        <img src="./assets/img/perfil.svg" alt="Avatar of Anderson Vasconcelos QA Engineer">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="about-container">
+                <div class="about-photo">
+                    <div class="about-placeholder">
+                        <img src="./assets/img/AndersonQA.svg" alt="Avatar of Anderson Vasconcelos QA Engineer">
+                    </div>
+                </div>
+                <div class="about-info">
+                    <span class="section-badge" id="about-badge"><i class="fas fa-user"></i> <span>About</span></span>
+                    <h2 class="about-title">Anderson Vasconcelos</h2>
+                    <ul class="about-details">
+                        <li id="about-hello">👋 I'm Anderson Vieira de Vasconcelos</li>
+                        <li id="about-desc">🔧 QA for over 2 years, working with manual testing and backend/frontend automation in financial/payment systems. I love digging into logs, metrics, observability and cloud to make sure everything runs smoothly.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="portfolio-section">
+            <div class="portfolio-container">
+                <h2 class="portfolio-title">Video Projects</h2>
+                <p class="portfolio-subtitle">It's always good to know a little bit of editing</p>
+                
+                <div class="portfolio-grid">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="./img/project1.jpg" alt="VisGeo Project">
+                            <div class="project-overlay">
+                                <span class="overlay-text">VisGeo</span>
+                                <p class="overlay-subtitle">Your city's trash in a modern system</p>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-name">VisGeo - Smart Waste Management</h3>
+                            <div class="project-footer">
+                                <a href="#" class="project-link">View Project</a>
+                                <div class="project-tags">
+                                    <i class="devicon-react-original colored tag-icon" title="React"></i>
+                                    <i class="devicon-typescript-plain colored tag-icon" title="TypeScript"></i>
+                                    <span class="tag watch">Watch</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="./assets/img/playwright-project.png" alt="Automation Testing Project">
+                            <div class="project-overlay">
+                                <span class="overlay-text">QA Automation</span>
+                                <p class="overlay-subtitle">End-to-end testing framework</p>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-name">E2E Testing Framework</h3>
+                            <div class="project-footer">
+                                <a href="#" class="project-link">View Project</a>
+                                <div class="project-tags">
+                                    <i class="devicon-playwright-plain colored tag-icon" title="Playwright"></i>
+                                    <i class="devicon-csharp-plain colored tag-icon" title="C#"></i>
+                                    <span class="tag watch">Watch</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="./assets/img/plawright-project.png" alt="DevOps Pipeline Project">
+                            <div class="project-overlay">
+                                <span class="overlay-text">CI/CD Pipeline</span>
+                                <p class="overlay-subtitle">Automated deployment workflow</p>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-name">DevOps Automation</h3>
+                            <div class="project-footer">
+                                <a href="#" class="project-link">View Project</a>
+                                <div class="project-tags">
+                                    <i class="devicon-docker-plain colored tag-icon" title="Docker"></i>
+                                    <i class="devicon-amazonwebservices-plain-wordmark colored tag-icon" title="AWS"></i>
+                                    <span class="tag watch">Watch</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills-section">
+            <div class="skills-container">
+                <span class="section-badge" id="skills-badge"><i class="fas fa-user-astronaut"></i> <span>Skills · Experience</span></span>
+                <h2 class="skills-title">Technologies & skills</h2>
+                <p class="skills-subtitle" id="skills-main-text">Techs I use daily</p>
+                <div class="skills-icons main-techs">
+                    <i class="devicon-playwright-plain colored" title="Playwright"></i>
+                    <i class="devicon-csharp-plain colored" title="C#"></i>
+                    <i class="devicon-amazonwebservices-plain-wordmark colored" title="AWS"></i>
+                    <i class="devicon-postgresql-plain colored" title="PostgreSQL"></i>
+                    <i class="devicon-azuresqldatabase-plain colored" title="SQL"></i>
+                    <i class="devicon-grafana-plain colored" title="Grafana"></i>
+                    <i class="devicon-react-original colored" title="React"></i>
+                    <i class="devicon-git-plain colored" title="Git"></i>
+                    <i class="devicon-docker-plain colored" title="Docker"></i>
+                    <i class="devicon-typescript-plain colored" title="TypeScript"></i>
+                </div>
+                <p class="skills-subtitle" id="skills-other-text">Other techs I've used in projects</p>
+                <div class="skills-icons other-techs">
+                    <i class="devicon-angularjs-plain colored" title="Angular"></i>
+                    <i class="devicon-jenkins-plain colored" title="Jenkins"></i>
+                    <i class="devicon-tailwindcss-plain colored" title="Tailwind CSS"></i>
+                    <i class="devicon-mongodb-plain colored" title="MongoDB"></i>
+                    <i class="devicon-dynamodb-plain colored" title="DynamoDB"></i>
+                </div>
+            </div>
+        </section>
+
+        <section id="career" class="career-section">
+            <div class="career-container">
+                <span class="section-badge" id="career-badge"><i class="fas fa-briefcase"></i> <span>Career</span></span>
+                <h2 class="career-title">Journey so far</h2>
+                
+                <div class="career-grid">
+                    <div class="career-column">
+                        <h3 class="career-column-title">Professional</h3>
+                        <p class="career-column-subtitle">2024 · Currently</p>
+                        
+                        <div class="career-cards">
+                            <div class="career-card">
+                                <h4 class="career-job-title">Mid-level QA Analyst at Hyperlocal</h4>
+                                <p class="career-job-description">Working as a Mid QA at Hyperlocal, ensuring the quality of financial products. Working with backend and frontend test automation and microservices. Managing QA team, test plans, metrics and performance.</p>
+                                <div class="career-job-footer">
+                                    <span class="career-duration">7 months</span>
+                                    <span class="career-dates">August/2025 · Currently</span>
+                                </div>
+                            </div>
+                            
+                            <div class="career-card">
+                                <h4 class="career-job-title">Junior QA Analyst at Fitbank</h4>
+                                <p class="career-job-description">Working as a Junior Quality Analyst at Fitbank, ensuring the quality of financial products. Executed manual and automated tests in APIs and microservices with support for data validation, integrations and financial flows in distributed environments.</p>
+                                <div class="career-job-footer">
+                                    <span class="career-duration">9 months</span>
+                                    <span class="career-dates">November/2024 · August/2025</span>
+                                </div>
+                            </div>
+                            
+                            <div class="career-card">
+                                <h4 class="career-job-title">QA Trainee Analyst at Fitbank</h4>
+                                <p class="career-job-description">Working as a Quality Analyst Trainee at Fitbank, I performed tests in APIs and microservices in financial systems, focused on validation of flows, data and integrations.</p>
+                                <div class="career-job-footer">
+                                    <span class="career-duration">6 months</span>
+                                    <span class="career-dates">May/2024 · November/2025</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="career-column">
+                        <h3 class="career-column-title">Academic</h3>
+                        <p class="career-column-subtitle">2023 · Currently</p>
+                        
+                        <div class="career-cards">
+                            <div class="career-card">
+                                <h4 class="career-job-title">Associate Degree, Systems Analysis and Development</h4>
+                                <p class="career-job-description">In the Systems Analysis and Development course at Unicesumar. Development of features in the main application and site. With React.js and Typescript in addition to studies in Next.js, Styled Components and architecture patterns.</p>
+                                <div class="career-job-footer">
+                                    <span class="career-duration">1 year and 6 months</span>
+                                    <span class="career-dates">February/2026 · August/2027</span>
+                                </div>
+                            </div>
+                            
+                            <div class="career-card">
+                                <h4 class="career-job-title">Bachelor's Degree, Computer Science - UFC</h4>
+                                <p class="career-job-description">Development of features in the main application and site. With React.js and Typescript in addition to studies in Next.js, Styled Components and architecture patterns.</p>
+                                <div class="career-job-footer">
+                                    <span class="career-duration">5 years</span>
+                                    <span class="career-dates">February/2023 · December/2028</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <p class="footer-text">
+                Copyright © Anderson Vasconcelos · <span id="footer-year">2026</span>
+            </p>
+            <div class="footer-social">
+                <a href="https://linkedin.com/in/andersonvasconcelos17" target="_blank" rel="noopener noreferrer" class="footer-icon" title="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="https://github.com/vascsx" target="_blank" rel="noopener noreferrer" class="footer-icon" title="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
